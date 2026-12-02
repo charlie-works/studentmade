@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudentMade | Ohio State student creators for local brands</title>
+<meta name="description" content="Verified Ohio State student creators make TikToks and Reels for campus-area businesses and student brands.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #16130f;
+    --muted: #5d574f;
+    --paper: #fbf8f3;
+    --card: #ffffff;
+    --line: #e6dfd4;
+    --accent: #bb0000;   /* scarlet */
+    --accent-ink: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, system-ui, -apple-system, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.55; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 20px 0; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .logo { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
+  .logo span { color: var(--accent); }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 2px solid var(--ink); color: var(--ink); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .hero { padding-top: 48px; padding-bottom: 56px; }
+  .hero h1 { font-size: clamp(34px, 6vw, 60px); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 18px; max-width: 14ch; }
+  .hero p { font-size: 19px; color: var(--muted); max-width: 46ch; margin: 0 0 28px; }
+  .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 24px; }
+  .samples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 720px; }
+  .phone { aspect-ratio: 9 / 16; background: #1f1b16; border-radius: 18px; display: flex; align-items: flex-end; padding: 14px; color: #fff; font-size: 14px; overflow: hidden; }
+  .phone video, .phone iframe { width: 100%; height: 100%; border: 0; border-radius: 12px; object-fit: cover; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: s; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .step::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; margin-bottom: 10px; }
+  .step h3 { margin: 0 0 6px; font-size: 17px; }
+  .step p { margin: 0; color: var(--muted); font-size: 15px; }
+  .prices { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .price { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .price.feature { border: 2px solid var(--accent); }
+  .price .tag { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+  .price h3 { margin: 6px 0 4px; font-size: 18px; }
+  .price .amt { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; }
+  .price p { color: var(--muted); font-size: 15px; margin: 8px 0 0; }
+  .note { color: var(--muted); font-size: 14px; margin-top: 16px; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+  .panel p { color: var(--muted); }
+  ul.check { padding-left: 20px; color: var(--muted); }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 820px) {
+    .samples { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+    .steps, .prices { grid-template-columns: 1fr 1fr; }
+    .split { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) {
+    .steps, .prices { grid-template-columns: 1fr; }
+    .hero { padding-top: 28px; padding-bottom: 40px; }
+  }
+</style>
+</head>
+<body>
+<!-- Before publishing: replace BRAND_FORM_LINK, CREATOR_FORM_LINK and EMAIL_ADDRESS, and swap the three sample boxes for your videos. -->
+<header>
+  <div class="wrap">
+    <div class="logo">StudentMade<span>.</span></div>
+    <a class="btn primary" href="BRAND_FORM_LINK">Book a Pilot</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>Ohio State students, talking about your business.</h1>
+    <p>Verified OSU student creators make short TikToks and Reels about campus-area businesses and student brands, then post them to their own followers. You approve every video before it goes live.</p>
+    <div class="ctas">
+      <a class="btn primary" href="BRAND_FORM_LINK">I'm a business</a>
+      <a class="btn" href="CREATOR_FORM_LINK">I'm an OSU student creator</a>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>What the videos look like</h2>
+      <div class="samples">
+        <!-- Replace each div with your sample video embed or a <video> tag -->
+        <div class="phone">Sample 1: coffee order</div>
+        <div class="phone">Sample 2: gym check-in</div>
+        <div class="phone">Sample 3: apartment tour</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step"><h3>Tell us the goal</h3><p>What do you want students to do after watching? Come in, sign a lease, download, try something new.</p></div>
+        <div class="step"><h3>We match creators</h3><p>Verified Ohio State students who already post, matched to your business and brief.</p></div>
+        <div class="step"><h3>You approve</h3><p>You see every video first. Nothing posts without your OK, and every post is labeled #ad.</p></div>
+        <div class="step"><h3>See the results</h3><p>One week after posting you get a one-page report: views, likes, comments, and what worked.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Simple pricing</h2>
+      <div class="prices">
+        <div class="price feature"><div class="tag">3 spots for January</div><h3>Pilot</h3><div class="amt">$299</div><p>4 videos from 4 different students. In exchange for a short testimonial.</p></div>
+        <div class="price"><h3>Starter</h3><div class="amt">$449</div><p>4 videos from 4 different students.</p></div>
+        <div class="price"><h3>Monthly</h3><div class="amt">$799</div><p>8 videos a month, with a fresh brief each month.</p></div>
+        <div class="price"><h3>Housing</h3><div class="amt">$899</div><p>6 videos plus a tour reel for apartment and housing communities.</p></div>
+      </div>
+      <p class="note">Optional views bonus: $2 per 1,000 views above 5,000, capped at $100 per video. Paid-ads usage rights: +$50 per video. We don't guarantee views or sales.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div class="panel">
+        <h2>For businesses</h2>
+        <ul class="check">
+          <li>Real students, not influencer agencies</li>
+          <li>Posted to the people who live near you</li>
+          <li>Every video approved by you, every post disclosed</li>
+          <li>Paid upfront, results in about two weeks</li>
+        </ul>
+        <a class="btn primary" href="BRAND_FORM_LINK">Book a Pilot</a>
+      </div>
+      <div class="panel">
+        <h2>For OSU students</h2>
+        <p>Get paid $65 or more per video to post about local spots and student brands. Pick the campaigns you want, film on your phone, post on your own account.</p>
+        <a class="btn" href="CREATOR_FORM_LINK">Apply to create</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    StudentMade is run by Ohio State students in Columbus. Questions: <a href="mailto:EMAIL_ADDRESS">EMAIL_ADDRESS</a>.
+    Not affiliated with The Ohio State University.
+  </div>
+</footer>
+</body>
+</html>
